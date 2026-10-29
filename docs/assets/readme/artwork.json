@@ -1,0 +1,77 @@
+{
+  "title": "AWS Secure Web VPC",
+  "titleFontSize": 86,
+  "mobileTitle": [
+    "AWS secure",
+    "web VPC"
+  ],
+  "eyebrow": "NETWORK SECURITY",
+  "tagline": "Layered network controls, in code.",
+  "mobileTagline": [
+    "Layered network",
+    "controls, in code."
+  ],
+  "description": [
+    "A VPC reference with subnet and traffic-control definitions.",
+    "Terraform configuration and architecture notes."
+  ],
+  "mobileDescription": [
+    "VPC, subnet and traffic-control definitions.",
+    "Terraform source and architecture notes."
+  ],
+  "footerLeft": "TERRAFORM",
+  "footerMiddle": "AWS / VPC",
+  "footerRight": "NETWORK / FILTERING / INPUTS",
+  "diagram": [
+    "VPC",
+    "RULES",
+    "APP"
+  ],
+  "summary": "An AWS VPC reference architecture with Terraform source, layered network-control definitions and configuration notes.",
+  "cards": [
+    {
+      "slug": "architecture",
+      "category": "ARCHITECTURE",
+      "title": "Follow the architecture",
+      "lines": [
+        "Review the components and the",
+        "documented processing or access flow."
+      ],
+      "footer": "DESIGN / REFERENCE FLOW",
+      "href": "aws-secure-vpc.svg"
+    },
+    {
+      "slug": "source",
+      "category": "IMPLEMENTATION",
+      "title": "Read the Terraform source",
+      "lines": [
+        "Inspect infrastructure declarations",
+        "and their configuration inputs."
+      ],
+      "footer": "SOURCE / REFERENCE CODE",
+      "href": "terraform/main.tf"
+    },
+    {
+      "slug": "setup",
+      "category": "GET STARTED",
+      "title": "Review the setup guide",
+      "lines": [
+        "Read prerequisites and setup steps",
+        "before adapting the example."
+      ],
+      "footer": "SETUP / CONFIGURATION",
+      "href": "#setup-guide"
+    },
+    {
+      "slug": "inputs",
+      "category": "CONFIGURATION",
+      "title": "Inspect input variables",
+      "lines": [
+        "Review the available configuration",
+        "inputs before changing the example."
+      ],
+      "footer": "TERRAFORM / INPUT VARIABLES",
+      "href": "terraform/variables.tf"
+    }
+  ]
+}

@@ -1,4 +1,53 @@
-# AWS Secure VPC for Web Applications
+<a id="aws-secure-vpc-for-web-applications"></a>
+
+<a href="#setup-guide">
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/readme/header-mobile.png">
+  <img src="docs/assets/readme/header.png" width="1440" alt="AWS Secure Web VPC. An AWS VPC reference architecture with Terraform source, layered network-control definitions and configuration notes.">
+</picture>
+</a>
+
+<p>
+  <a href="#setup-guide"><strong>Start here ↗</strong></a> &nbsp; / &nbsp;
+  <a href="terraform/main.tf">Source</a> &nbsp; / &nbsp;
+  <a href="#project-guide">Project guide</a> &nbsp; / &nbsp;
+  <a href="https://github.com/jmragsdale">Profile</a>
+</p>
+
+An AWS VPC reference architecture with Terraform source, layered network-control definitions and configuration notes.
+
+## Explore the project
+
+Open a card for source, examples or supporting documentation.
+
+<p>
+<a href="aws-secure-vpc.svg">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/architecture-dark.png">
+  <img src="docs/assets/readme/architecture-light.png" width="360" alt="Follow the architecture. Review the components and the documented processing or access flow.">
+</picture>
+</a>
+<a href="terraform/main.tf">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/source-dark.png">
+  <img src="docs/assets/readme/source-light.png" width="360" alt="Read the Terraform source. Inspect infrastructure declarations and their configuration inputs.">
+</picture>
+</a>
+<a href="#setup-guide">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/setup-dark.png">
+  <img src="docs/assets/readme/setup-light.png" width="360" alt="Review the setup guide. Read prerequisites and setup steps before adapting the example.">
+</picture>
+</a>
+<a href="terraform/variables.tf">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme/inputs-dark.png">
+  <img src="docs/assets/readme/inputs-light.png" width="360" alt="Inspect input variables. Review the available configuration inputs before changing the example.">
+</picture>
+</a>
+</p>
+
+## Project guide
 
 Production-ready AWS VPC architecture with layered security controls, WAF integration, and automated compliance validation for secure web application hosting.
 
@@ -7,6 +56,9 @@ Production-ready AWS VPC architecture with layered security controls, WAF integr
 Battle-tested VPC architecture implementing defense-in-depth security with public/private subnets, NAT Gateway, security groups, NACLs, and AWS WAF for web application protection.
 
 ## 🏗️ Architecture
+
+<details>
+<summary>Architecture flow (text)</summary>
 
 ```
 ┌─────────────────────────────────────────────┐
@@ -36,6 +88,8 @@ Battle-tested VPC architecture implementing defense-in-depth security with publi
 └─────────────────────────────────────────────┘
 ```
 
+</details>
+
 ## ✨ Features
 
 - 🌐 **Multi-AZ Design** - High availability across zones
@@ -45,6 +99,8 @@ Battle-tested VPC architecture implementing defense-in-depth security with publi
 - 🔐 **Security Groups** - Stateful firewalls
 - 📊 **VPC Flow Logs** - Network traffic monitoring
 - 🔄 **NAT Gateway** - Secure outbound connectivity
+
+<a id="setup-guide"></a>
 
 ## 🚀 Quick Start
 
@@ -84,3 +140,10 @@ terraform apply
 ---
 
 ⭐ **Building secure infrastructure?** Star this repo!
+
+<details>
+<summary>README visual assets</summary>
+
+[Artwork sources and regeneration notes](docs/assets/readme/README.md).
+
+</details>
